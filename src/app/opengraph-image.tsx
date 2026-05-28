@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "RetainAI - AI CRM удержания клиентов";
+export const alt = "Apex Detail - премиальная детейлинг студия автомобилей";
 export const size = {
   width: 1200,
   height: 630,
@@ -15,7 +15,7 @@ export default function Image() {
         style={{
           alignItems: "center",
           background:
-            "radial-gradient(circle at 30% 10%, rgba(124,58,237,0.42), transparent 34%), linear-gradient(135deg, #020617 0%, #050816 55%, #0f172a 100%)",
+            "radial-gradient(circle at 30% 10%, rgba(212,175,55,0.28), transparent 34%), linear-gradient(135deg, #020617 0%, #09090b 55%, #18181b 100%)",
           color: "white",
           display: "flex",
           fontFamily: "Arial",
@@ -36,8 +36,8 @@ export default function Image() {
             width: "100%",
           }}
         >
-          <div style={{ color: "#c4b5fd", fontSize: 30, letterSpacing: 4 }}>
-            RETAINAI
+          <div style={{ color: "#fde68a", fontSize: 30, letterSpacing: 4 }}>
+            APEX DETAIL
           </div>
           <div
             style={{
@@ -48,7 +48,7 @@ export default function Image() {
               maxWidth: 820,
             }}
           >
-            Отток под контролем
+            Идеальный блеск. Без компромиссов.
           </div>
           <div
             style={{
@@ -58,8 +58,8 @@ export default function Image() {
               maxWidth: 850,
             }}
           >
-            Enterprise AI CRM для прогнозирования оттока и удержания B2B
-            SaaS-клиентов.
+            Премиальная студия детейлинга, полировки, керамики и защиты
+            автомобилей.
           </div>
         </div>
       </div>

@@ -1,8 +1,8 @@
-# RetainAI Landing
+# Apex Detail Landing
 
-Premium B2B AI SaaS landing page for an enterprise customer-retention platform.
-The site presents a cinematic hero, AI CRM dashboard preview, retention analytics,
-trust indicators, product storytelling, and a Vercel-ready production setup.
+Premium automotive detailing landing page for a luxury car care studio.
+The site presents a cinematic hero, detailing services, before/after showcase,
+gallery, client reviews, contact CTA, and a Vercel-ready production setup.
 
 ## Screenshots
 
@@ -10,7 +10,8 @@ Add final production screenshots here after deployment.
 
 - Desktop hero: `docs/screenshots/desktop-hero.png`
 - Mobile hero: `docs/screenshots/mobile-hero.png`
-- Product dashboard: `docs/screenshots/dashboard-preview.png`
+- Services section: `docs/screenshots/services.png`
+- Gallery section: `docs/screenshots/gallery.png`
 - Full page: `docs/screenshots/full-page.png`
 
 ## Tech Stack
@@ -91,9 +92,9 @@ src/
 │  └─ page.tsx
 ├─ components/
 │  └─ landing/
+│     ├─ contact-section.tsx
 │     ├─ feature-grid.tsx
 │     ├─ hero-section.tsx
-│     ├─ pricing-section.tsx
 │     ├─ site-footer.tsx
 │     └─ site-header.tsx
 └─ data/

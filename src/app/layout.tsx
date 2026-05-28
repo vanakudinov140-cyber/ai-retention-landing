@@ -13,24 +13,24 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ai-retention-landing.vercel.app"),
+  metadataBase: new URL("https://apex-detail.vercel.app"),
   title: {
-    default: "RetainAI | AI-платформа удержания клиентов",
-    template: "%s | RetainAI",
+    default: "Apex Detail | Премиальный детейлинг автомобилей",
+    template: "%s | Apex Detail",
   },
   description:
-    "Enterprise AI CRM для прогнозирования оттока, сценариев продления и удержания B2B SaaS-клиентов.",
+    "Премиальная детейлинг-студия: полировка, керамическое покрытие, защитная плёнка, химчистка салона и антихром.",
   keywords: [
-    "AI удержание клиентов",
-    "предиктивная CRM",
-    "SaaS retention",
-    "прогноз оттока",
-    "customer success AI",
+    "детейлинг Москва",
+    "керамическое покрытие авто",
+    "полировка кузова",
+    "защитная пленка авто",
+    "премиальный детейлинг",
   ],
-  authors: [{ name: "RetainAI" }],
-  creator: "RetainAI",
-  publisher: "RetainAI",
-  applicationName: "RetainAI",
+  authors: [{ name: "Apex Detail" }],
+  creator: "Apex Detail",
+  publisher: "Apex Detail",
+  applicationName: "Apex Detail",
   alternates: {
     canonical: "/",
   },
@@ -40,11 +40,11 @@ export const metadata: Metadata = {
     apple: "/favicon.ico",
   },
   openGraph: {
-    title: "RetainAI | Отток под контролем",
+    title: "Apex Detail | Идеальный блеск. Без компромиссов.",
     description:
-      "AI-платформа для B2B SaaS-команд: прогноз оттока, retention-сценарии и измеримый вклад в ARR.",
+      "Премиальная студия детейлинга и защиты автомобилей: керамика, PPF, полировка, химчистка и антихром.",
     url: "/",
-    siteName: "RetainAI",
+    siteName: "Apex Detail",
     locale: "ru_RU",
     type: "website",
     images: [
@@ -52,15 +52,15 @@ export const metadata: Metadata = {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "RetainAI - AI CRM удержания клиентов",
+        alt: "Apex Detail - премиальная детейлинг студия автомобилей",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "RetainAI | Отток под контролем",
+    title: "Apex Detail | Премиальный детейлинг автомобилей",
     description:
-      "Enterprise AI CRM для прогнозирования оттока и удержания B2B SaaS-клиентов.",
+      "Полировка, керамика, защитная плёнка и химчистка салона в luxury automotive стиле.",
     images: ["/opengraph-image"],
   },
   robots: {
